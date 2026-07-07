@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marcelo Martinez Rebatta — Portafolio</title>
+  <meta name="description" content="Portafolio personal de Marcelo Martinez Rebatta." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="top">
+    <a href="#top" class="nav__logo">MM<span>.</span></a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <p class="hero__kicker">Portafolio personal</p>
+    <h1 class="hero__title">Hola, soy <span>Marcelo Martinez</span></h1>
+    <p class="hero__sub">Marcelo Martinez Rebatta · Código U20231A940 · Algoritmo y Estructura de Datos</p>
+    <div class="hero__actions">
+      <a href="#proyectos" class="btn btn--solid">Ver proyectos</a>
+      <a href="#contacto" class="btn btn--ghost">Contacto</a>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="section" id="sobre">
+    <h2 class="section__title">Sobre mí</h2>
+    <div class="about">
+      <p>
+        Soy Marcelo Martinez Rebatta, estudiante del curso Algoritmo y Estructura
+        de Datos (código U20231A940). Este portafolio reúne los proyectos y
+        trabajos que desarrollo a lo largo del curso.
+      </p>
+      <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Git</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section" id="proyectos">
+    <h2 class="section__title">Proyectos</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Listas enlazadas</h3>
+        <p>Gestor de datos usando listas simples y dobles: insertar, eliminar y recorrer nodos.</p>
+        <a href="#" class="card__link">Ver más →</a>
+      </article>
+      <article class="card">
+        <h3>Pilas y colas</h3>
+        <p>Implementación de estructuras LIFO y FIFO aplicadas a un caso práctico del curso.</p>
+        <a href="#" class="card__link">Ver más →</a>
+      </article>
+      <article class="card">
+        <h3>Ordenamiento y búsqueda</h3>
+        <p>Algoritmos de ordenamiento (burbuja, inserción) y búsqueda binaria con análisis de complejidad.</p>
+        <a href="#" class="card__link">Ver más →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <h2 class="section__title">Contacto</h2>
+    <p class="contact__text">¿Quieres hablar? Escríbeme.</p>
+    <div class="contact__links">
+      <a href="mailto:marcelosebas27@gmail.com">marcelosebas27@gmail.com</a>
+      <a href="https://github.com/marcelomartinez" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/tu-usuario" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Marcelo Martinez Rebatta · U20231A940. Hecho con HTML, CSS y JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
