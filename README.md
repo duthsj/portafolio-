@@ -35,11 +35,11 @@ Abre `index.html` con doble clic, o usa una extensión tipo *Live Server* en VS 
    git add .
    git commit -m "Portafolio inicial"
    git branch -M main
-   git remote add origin https://github.com/marcelomartinez/portafolio.git
+   git remote add origin https://github.com/duthsj/portafolio-.git
    git push -u origin main
    ```
 3. En GitHub: **Settings → Pages**.
 4. En *Branch* elige `main` y carpeta `/root`. Guarda.
-5. Espera ~1 min. Tu link será: `https://marcelomartinez.github.io/portafolio/`
+5. Espera ~1 min. Tu link será: `https://duthsj.github.io/portafolio-/`
 
 Ese link es el que entregas.
